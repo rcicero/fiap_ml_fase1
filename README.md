@@ -28,7 +28,7 @@ py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m jupyterlab
 ```
 
-A base **Telco Customer Churn (IBM)** já vem no repositório, em `data/raw/telco_customer_churn.csv`, então os notebooks funcionam logo após a instalação. A [pasta de dados](data/) registra a origem, a versão, a licença e o alvo.
+A base **Telco Customer Churn (IBM)** já vem no repositório, em `data/raw/telco_customer_churn.csv`, então os notebooks funcionam logo após a instalação. A [pasta de dados](data/) registra a origem, a versão, a licença e o alvo. O [dicionário de dados](docs/dicionario-de-dados.md) explica cada uma das 21 colunas.
 
 ## Como dividir a EDA entre cinco pessoas
 
@@ -52,7 +52,7 @@ Uma divisão inicial possível é **qualidade dos dados**, **variáveis numéric
 | [`tests/`](tests/) | Testes automatizados do pipeline e da API. |
 | [`data/`](data/) | Base original em `raw/`, com registro de origem e licença. Saídas locais ficam em `processed/`. |
 | [`artifacts/`](artifacts/) | Saídas locais do treinamento, como modelos serializados e métricas. |
-| [`docs/`](docs/) | Backlog, síntese da EDA e documentação das entregas. |
+| [`docs/`](docs/) | Backlog, [dicionário de dados](docs/dicionario-de-dados.md), [EDA geral](docs/eda-geral.md), síntese da EDA e documentação das entregas. |
 
 ## Entregas da fase
 
