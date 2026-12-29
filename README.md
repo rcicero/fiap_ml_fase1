@@ -38,6 +38,8 @@ Cada integrante pode fazer sua análise em um notebook próprio e trabalhar em u
 2. Use a mesma versão da base que o grupo escolheu. Registre a pergunta, as evidências, as limitações e as recomendações no seu notebook.
 3. Abra um pull request com sua análise. Depois da revisão, consolidem os achados e as decisões de pré-processamento no [resumo da EDA](docs/eda-consolidada.md).
 
+A [EDA geral](docs/eda-geral.md) já está disponível, com gráficos e recomendações, e pode servir de ponto de partida.
+
 Uma divisão inicial possível é **qualidade dos dados**, **variáveis numéricas**, **variáveis categóricas**, **perfil do churn** e **vazamento de dados e features candidatas**. Usem os [combinados de contribuição](CONTRIBUTING.md) para organizar as branches e as revisões.
 
 ## Estrutura do repositório
