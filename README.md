@@ -28,7 +28,7 @@ py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m jupyterlab
 ```
 
-A base **Telco Customer Churn** é a candidata do backlog. O grupo deve validar a fonte e registrar a versão, a licença e o alvo antes de usar a base como referência. A [pasta de dados](data/) descreve onde colocar a cópia local que o notebook espera.
+A base **Telco Customer Churn (IBM)** já vem no repositório, em `data/raw/telco_customer_churn.csv`, então os notebooks funcionam logo após a instalação. A [pasta de dados](data/) registra a origem, a versão, a licença e o alvo. O [dicionário de dados](docs/dicionario-de-dados.md) explica cada uma das 21 colunas.
 
 ## Como dividir a EDA entre cinco pessoas
 
@@ -37,6 +37,8 @@ Cada integrante pode fazer sua análise em um notebook próprio e trabalhar em u
 1. No JupyterLab, duplique o [notebook-base de EDA](notebooks/eda/template.ipynb) na mesma pasta e renomeie a cópia para `<nome>-<tema>.ipynb`. Um exemplo é `ana-qualidade-dos-dados.ipynb`.
 2. Use a mesma versão da base que o grupo escolheu. Registre a pergunta, as evidências, as limitações e as recomendações no seu notebook.
 3. Abra um pull request com sua análise. Depois da revisão, consolidem os achados e as decisões de pré-processamento no [resumo da EDA](docs/eda-consolidada.md).
+
+A [EDA geral](docs/eda-geral.md) já está disponível, com gráficos e recomendações, e pode servir de ponto de partida.
 
 Uma divisão inicial possível é **qualidade dos dados**, **variáveis numéricas**, **variáveis categóricas**, **perfil do churn** e **vazamento de dados e features candidatas**. Usem os [combinados de contribuição](CONTRIBUTING.md) para organizar as branches e as revisões.
 
@@ -48,9 +50,9 @@ Uma divisão inicial possível é **qualidade dos dados**, **variáveis numéric
 | [`notebooks/modelagem/`](notebooks/modelagem/) | Experimentos e comparação entre Regressão Logística, Random Forest e MLP. |
 | [`src/churn/`](src/churn/) | Código compartilhado de pré-processamento, treino, inferência e API. |
 | [`tests/`](tests/) | Testes automatizados do pipeline e da API. |
-| [`data/`](data/) | Instruções sobre a base. Arquivos brutos e processados ficam nas pastas locais `raw/` e `processed/`. |
+| [`data/`](data/) | Base original em `raw/`, com registro de origem e licença. Saídas locais ficam em `processed/`. |
 | [`artifacts/`](artifacts/) | Saídas locais do treinamento, como modelos serializados e métricas. |
-| [`docs/`](docs/) | Backlog, síntese da EDA e documentação das entregas. |
+| [`docs/`](docs/) | Backlog, [dicionário de dados](docs/dicionario-de-dados.md), [EDA geral](docs/eda-geral.md), síntese da EDA e documentação das entregas. |
 
 ## Imagem Docker
 

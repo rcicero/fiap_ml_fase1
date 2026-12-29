@@ -19,6 +19,7 @@ htmlcov/
 # Dados e saídas reproduzíveis
 /data/raw/*
 !/data/raw/.gitkeep
+!/data/raw/telco_customer_churn.csv
 /data/processed/*
 !/data/processed/.gitkeep
 /artifacts/*

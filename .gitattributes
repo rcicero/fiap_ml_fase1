@@ -1,0 +1,2 @@
+# Preserva os bytes da base para que o SHA-256 seja igual em qualquer sistema
+/data/raw/*.csv -text
