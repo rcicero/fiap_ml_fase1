@@ -28,7 +28,7 @@ py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m jupyterlab
 ```
 
-A base **Telco Customer Churn** é a candidata do backlog. O grupo deve validar a fonte e registrar a versão, a licença e o alvo antes de usar a base como referência. A [pasta de dados](data/) descreve onde colocar a cópia local que o notebook espera.
+A base **Telco Customer Churn (IBM)** já vem no repositório, em `data/raw/telco_customer_churn.csv`, então os notebooks funcionam logo após a instalação. A [pasta de dados](data/) registra a origem, a versão, a licença e o alvo.
 
 ## Como dividir a EDA entre cinco pessoas
 
@@ -48,7 +48,7 @@ Uma divisão inicial possível é **qualidade dos dados**, **variáveis numéric
 | [`notebooks/modelagem/`](notebooks/modelagem/) | Experimentos e comparação entre Regressão Logística, Random Forest e MLP. |
 | [`src/churn/`](src/churn/) | Código compartilhado de pré-processamento, treino, inferência e API. |
 | [`tests/`](tests/) | Testes automatizados do pipeline e da API. |
-| [`data/`](data/) | Instruções sobre a base. Arquivos brutos e processados ficam nas pastas locais `raw/` e `processed/`. |
+| [`data/`](data/) | Base original em `raw/`, com registro de origem e licença. Saídas locais ficam em `processed/`. |
 | [`artifacts/`](artifacts/) | Saídas locais do treinamento, como modelos serializados e métricas. |
 | [`docs/`](docs/) | Backlog, síntese da EDA e documentação das entregas. |
 
