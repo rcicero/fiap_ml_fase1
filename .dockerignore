@@ -1,0 +1,8 @@
+# Só entra no contexto de build o que a imagem usa
+*
+!requirements-api.txt
+!src/
+!artifacts/
+**/__pycache__/
+**/*.py[cod]
+**/.env*
