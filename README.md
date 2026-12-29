@@ -52,6 +52,23 @@ Uma divisão inicial possível é **qualidade dos dados**, **variáveis numéric
 | [`artifacts/`](artifacts/) | Saídas locais do treinamento, como modelos serializados e métricas. |
 | [`docs/`](docs/) | Backlog, síntese da EDA e documentação das entregas. |
 
+## Imagem Docker
+
+A imagem contém Python 3.11, as dependências de [`requirements-api.txt`](requirements-api.txt), o código de `src/` e o conteúdo de `artifacts/` no momento do build. O `requirements.txt` inclui esse mesmo arquivo e acrescenta as ferramentas de desenvolvimento.
+
+```bash
+docker build -t churn-api .
+docker run --rm -p 8000:8000 churn-api
+```
+
+Por padrão, o container procura o objeto `app` em `src/churn/api.py`. **Ele só inicia depois que a API for implementada nesse caminho.** O healthcheck da imagem consulta `GET /health`.
+
+| Opção do `docker run` | Para que serve |
+| --- | --- |
+| `-e APP_MODULE=pacote.modulo:app` | Servir outra aplicação ASGI de `src/`. |
+| `-e PORT=9000 -p 9000:9000` | Mudar a porta. |
+| `-v "$(pwd)/artifacts:/app/artifacts:ro"` | Usar outro modelo sem refazer a imagem. |
+
 ## Entregas da fase
 
 O [mapa do backlog](docs/backlog.md) indica onde entram os dez épicos e o que cada um precisa entregar. Comecem pelo **ML Canvas, pela escolha da base e pela definição das métricas**. A EDA alimentará o pré-processamento, que será compartilhado entre os três experimentos de modelagem. O pipeline do modelo escolhido servirá à API FastAPI, com `GET /health` e `POST /predict`.

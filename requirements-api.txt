@@ -1,0 +1,5 @@
+# Dependências de execução da API (instaladas na imagem Docker)
+fastapi>=0.115,<1
+pandas>=2.2,<3
+scikit-learn>=1.5,<2
+uvicorn>=0.32,<1
